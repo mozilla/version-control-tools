@@ -124,7 +124,7 @@ hg-ssh-tools = [
     { include-group = "vcsreplicator-deps" },
     "boto3",
     "boto",
-    "mercurial==7.2.2",
+    "mercurial==7.2.5",
     "python-hglib",
     "python-ldap>=3.4.2",
     "tabulate",
@@ -134,13 +134,13 @@ hg-ssh-bundles = [
     "boto3",
     "google-cloud-storage",
     "kafka-python==1.4.6",
-    "mercurial==7.2.2",
+    "mercurial==7.2.5",
     "python-hglib==2.6.1",
 ]
 
 hg-ssh-pash = [
     "kafka-python==1.4.6",
-    "mercurial==7.2.2",
+    "mercurial==7.2.5",
     "python-ldap",
     "sentry-sdk==0.7.14",
     "six",
