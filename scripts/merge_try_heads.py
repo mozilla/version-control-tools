@@ -7,7 +7,7 @@
 # repository's `pyproject.toml`.
 # /// script
 # requires-python = ">=3.9"
-# dependencies = ["mercurial==7.2.2"]
+# dependencies = ["mercurial==7.2.5"]
 # ///
 
 """Collapse the heads of the Try repository via dummy merges.
